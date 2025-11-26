@@ -1,0 +1,120 @@
+.container{
+    background-color: black;
+    width: 100%;
+    height: 90%;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subcontainer1{
+    background-color: #1e1e1e; /* Remover */
+    width: 50%;
+    height: 100%;
+    padding: 80px 80px 80px 128px;
+}
+.subcontainer2{
+    background-color: #1a1a1a; /* Remover */
+    width: 50%;
+    height: 100%;
+}
+
+.table {
+    background-color: black; /* Transparente */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+    width: 100%;
+}
+
+#historyTable {
+    width: 100%;
+    color: #ffffff; 
+    border: 2px solid #616161;
+    border-radius: 8px;
+}
+
+/* Cabeçalho */
+#historyTable thead th {
+    font-weight: 500; 
+    text-align: left;
+    padding: 12px 0;
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    font-size: 80%; 
+}
+
+/* --- Estilo do Corpo (TBODY e TD) --- */
+
+#historyTable tbody td {
+    color: #f0f0f0;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05); 
+    font-size: 90%; 
+}
+
+#historyTable tbody tr:hover {
+    background-color: #282828; 
+}
+
+#historyTable thead th:nth-child(1),
+#historyTable tbody td:nth-child(1) { 
+    text-align: center;
+}
+#historyTable tbody td:nth-child(3) { 
+    text-align: center;
+}
+
+.status {
+    font-size: 75%;
+    font-weight: 600;
+    display: inline-block;
+    color: #ffffff;
+}
+
+.rascunho {
+    background-color: #444444; 
+}
+
+.emfila {
+    background-color: #7b002c; 
+}
+
+.emproducao {
+    background-color: #b8860b; 
+}
+
+.concluido {
+    background-color: #1e8449; 
+}
+
+.enviado {
+    background-color: #3498db; 
+}
+
+/* Item Shapes */
+.item {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin: 0 4px;
+    border-radius: 4px; 
+    outline-style: solid;
+    outline-width: 2px;
+}
+
+.square {
+    outline-color: #FCD34D;
+    background-color: #FEF3C7;
+}
+
+.pentagon {
+    outline-color: #6EE7B7;
+    background-color: #D1FAE5; 
+}
+
+.circle {
+    outline-color: #93C5FD;
+    background-color: #DBEAFE; 
+    border-radius: 50%; 
+}
