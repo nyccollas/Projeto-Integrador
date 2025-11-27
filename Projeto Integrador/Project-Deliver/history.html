@@ -31,10 +31,10 @@
 </header>
 
 <body>
-    <div class="container">
-        <div class="subcontainer1">
+    <div class="screen">
+        <div class="container1">
 
-            <h1>Histórico de pedidos</h1>
+            <h1 class="title">Histórico de pedidos</h1>
 
             <table id="historyTable">
                 <thead>
@@ -52,7 +52,7 @@
                         <td>
                             <span class="item square"></span>
                             <span class="item circle"></span>
-                            <span class="item star"></span>
+                            <span class="item pentagon"></span>
                         </td>
                         <td>Nycolas Prado</td>
                     </tr>
@@ -60,8 +60,36 @@
             </table>
 
         </div>
-        <div class="subcontainer2">
+        <div class="container2">
+            <div class="subcontainer1">
+                <h2>Fila de Execução</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi commodi consequuntur harum.
+                    Commodi iure molestias, possimus accusamus esse recusandae iste.</p>
+            </div>
+            <div class="subcontainer2">
 
+                <table id="queryTable">
+                <thead>
+                    <tr>
+                        <th>ID PEDIDO</th>
+                        <th>ITEM</th>
+                        <th>SERVIÇO DE PEDIDO</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>59226</td>
+                        <td>
+                            <span class="item square"></span>
+                            <span class="item circle"></span>
+                            <span class="item pentagon"></span>
+                        </td>
+                        <td><span class="status rascunho">Rascunho</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            </div>
         </div>
     </div>
 </body>
